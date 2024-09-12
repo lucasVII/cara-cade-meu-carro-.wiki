@@ -80,10 +80,6 @@ Durante as refeições em restaurantes ou lanchonetes, o tempo de permanência n
 
 Você acha que seria útil ter um sistema de reserva de vagas antecipadas para o estacionamento, especialmente durante horários de pico? Quais melhorias no sistema de estacionamento fariam sua experiência nos restaurantes do shopping mais agradável?
 
-2.10 Simulação de Resposta a uma Pergunta Específica
-
-Você já se viu na situação de estar rodando por um estacionamento aparentemente lotado, porém enquanto rodava sempre via alguém conseguindo estacionar lá na frente ou pior lá na curva que você optou por não fazer? Para mim é frustrante, assim como imagino que para todo mundo seja. Estou convicto que raramente o estacionamento está realmente lotado e que sempre há vagas disponíveis, embora de difícil visualização. É por isso que estou realizando essa pesquisa para inicialmente saber se isso é um problema que lhe diz respeito também e, caso a resposta seja positiva, quais as soluções que você imagina pudessem ser implementadas para mitigar esse problema e melhorar a experiência de nós, usuários-consumidores?
-
 2.11 O problema de um guri da colônia dentro de um prédio que possui mais pessoas transitando do que havia de habitantes na cidade em que cresceu. Mais uma simulação de resposta.
 
 PERGUNTA ESPECÍFICA:
