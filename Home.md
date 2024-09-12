@@ -80,21 +80,15 @@ Durante as refeições em restaurantes ou lanchonetes, o tempo de permanência n
 
 Você acha que seria útil ter um sistema de reserva de vagas antecipadas para o estacionamento, especialmente durante horários de pico? Quais melhorias no sistema de estacionamento fariam sua experiência nos restaurantes do shopping mais agradável?
 
-2.11 O problema de um guri da colônia dentro de um prédio que possui mais pessoas transitando do que havia de habitantes na cidade em que cresceu. Mais uma simulação de resposta.
+2.10 Simulação de Resposta a uma Pergunta Específica
 
-PERGUNTA ESPECÍFICA:
+Você já se viu na situação de estar rodando por um estacionamento aparentemente lotado, porém enquanto rodava sempre via alguém conseguindo estacionar lá na frente ou pior lá na curva que você optou por não fazer? Para mim é frustrante, assim como imagino que para todo mundo seja. Estou convicto que raramente o estacionamento está realmente lotado e que sempre há vagas disponíveis, embora de difícil visualização. É por isso que estou realizando essa pesquisa para inicialmente saber se isso é um problema que lhe diz respeito também e, caso a resposta seja positiva, quais as soluções que você imagina pudessem ser implementadas para mitigar esse problema e melhorar a experiência de nós, usuários-consumidores?
 
-É comum em shopping centers muito grandes que alguns usuários se esqueçam completamente onde deixaram seu veículo. Se esse também é o seu caso, talvez você já tenha pensado em propostas para mitigar esse problema.
-
-"blá, blá, blá, as tais colunas B1 ou A7 ou X9 não me dizem coisa alguma e jamais as lembro na hora em que preciso, mesmo olhando várias vezes e repetindo comigo mesmo 'não é possível que não gravei'. Como já me aconteceu várias vezes e conheço outras pessoas sem inclinação a gravar informações tão irrelevantes além do uso no curtíssimo prazo, pensei em algumas soluções baseadas em 'identificação de local da barraca em grandes festivais', 'localização do gato fujão', 'mapas audiodigitais em museus' e técnicas de exteriorização da memória na era da hiperinformação"
-
-    Funcionalidade anexa à funcionalidade de Localização de Vagas: Ao acender a luz verde indicando carro estacionado acima (solução apresentada no item anterior), o aplicativo poderia imediatamente gravar as 'coordenadas' do local por um código de identificação do dispositivo IoT relativa à citada luz (supondo que OCR não seria praticável nesses casos). Ao buscar o veículo no estacionamento, o mapa indicaria onde está o meu carro, no caso onde está a luz verde. Tal solução independeria das limitações das técnicas de geolocalização em espaços fechados e mesmo de haver acesso à internet.
-
-    QR Code ou NFC próximo às vagas: Outra ideia seria colocar QR codes ou dispositivos NFC próximos às vagas (em cada pilar, por exemplo). Assim, ao estacionar, o usuário pode escanear o código com o celular ou aproximar o telefone de um ponto NFC, registrando automaticamente a seção em que o carro foi deixado. Depois, quando for sair, o aplicativo mostraria a localização exata. Ambas as soluções indpendem das das limitações das técnicas de geolocalização em espaços fechados e a solução via NFC independe mesmo de haver acesso à internet.
-
-    Totens de Localização: A instalação de totens interativos cuidadosamente espaçados para não se tornar uma solução cara, nem inócua, também pode atingir o efeito desejado. Os totens poderiam usar NFC, QR Code ou simples opção de digitar a placa do veículo para aqueles que, como eu, costumam estar com o celular sem bateria ou esquecido em casa.
-
-    Mapas Digitais com Áudio - Acessibilidade. A qualquer das soluções acima pode ser adicionada uma função de guia com áudio. Assim, ao digitar a placa do carro ou acessar a localização pelo aplicativo, o sistema poderia guiar o usuário até o veículo usando instruções de áudio, como em aplicativos de navegação. Isso ajudaria não apenas as pessoas com algum tipo de deficiência ou capacidade reduzida, mas potencialmente a todos em áreas grandes e confusas dos estacionamentos.
+Soluções Possíveis:
+Sistema de Indicação de Vagas Livres: sistema de sinalização eletrônica que mostrasse o número de vagas disponíveis em cada área do estacionamento (placa com atualização em tempo real do número de vagas existentes no andar/setor);
+Luzes Indicativas: sistema baseado em IoT que identifique se a vaga está ou não ocupada e sinalize conforme em local facilmente visível, normalmente acima dos veículos e na borda interna da vaga (vermelho para ocupada, verde para livre);
+Funcionalidade de Reserva de Vagas (ou aplicativo específico). Pode basear-se em créditos de confiabilidade/fidelidade do consumidor, por exemplo.
+Funcionalidade de Validação de Estacionamento de Curta Duração no horário de almoço, podendo a validação ser realizada mediante simples escaneamento da nota fiscal pelo aplicativo, o que estimularia maior rotatividade de consumidores em períodos específicos, especialmente daqueles que utilizam na rotina diária fundamentalmnte a praça de alimentação e os cafés.
 
 3. Descrição Geral do Sistema Visão Geral: O sistema de controle de estacionamento automatizado permitirá que os motoristas entrem, estacionem, paguem e saiam do estacionamento de maneira eficiente. Ele monitorará o uso de vagas, processará pagamentos eletrônicos, integrará com aplicativos móveis e fornecerá relatórios detalhados para os administradores do estacionamento e permitirá que os usuários registrem a localização de seus carros quando estacionarem e, posteriormente, recuperem essa informação através de um aplicativo ou de totens interativos no local.
 
